@@ -3,6 +3,19 @@ Arduino Uno prototype using capacitive soil sensing, hysteresis and a low-voltag
 
 ![Wiring overview](hardware/circuit-diagram.svg)
 
+## Components Required
+
+| Quantity | Component | Purpose |
+| --- | --- | --- |
+| 1 | Arduino Uno | Controller |
+| 1 | Capacitive soil-moisture sensor (0–5 V analog output) | Moisture input |
+| 1 | Active-LOW relay module with suitable input pull-up | Pump switch |
+| 1 | Float switch | Low-water interlock |
+| 1 | Normally-open pushbutton | Manual request |
+| 1 each | Low-voltage DC pump, suitably rated flyback diode, separate fused DC supply | Pump and motor protection |
+| 1 | USB cable / suitable USB power supply | Board power and programming |
+| As needed | Breadboard and jumper wires | Low-voltage bench connections |
+
 ## Features
 - Ten-sample moisture averaging; dry/wet thresholds 650/580 (calibrate).
 - Float-switch water availability interlock.
